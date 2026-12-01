@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 26
-  productGUID: e1826d2c947c016469abe0cf58fe6336
+  productGUID: b92556ef3ba16fb458d079a1bc37a6e4
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: Devcon #3
+  productName: rapid prototype 3
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -682,14 +682,14 @@ PlayerSettings:
   apiCompatibilityLevelPerPlatform: {}
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: Devcon #3
+  metroPackageName: rapid prototype 3
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: Devcon #3
+  metroApplicationDescription: rapid prototype 3
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
@@ -759,11 +759,11 @@ PlayerSettings:
   apiCompatibilityLevel: 6
   activeInputHandler: 0
   windowsGamepadBackendHint: 0
-  cloudProjectId: 0fafb900-6578-42d3-a234-111b00c63178
+  cloudProjectId: daf85b42-0bf9-46f0-ad56-5f1d0c871757
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: Devcon #3
-  organizationId: cozycatsrkewl
+  projectName: rapid prototype 3
+  organizationId: screams_in_bisexual
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
