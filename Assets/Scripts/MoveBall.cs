@@ -17,11 +17,12 @@ public class MoveBall : MonoBehaviour
     //Score in golf
     public float stroke;
 
-    public  
+    Rigidbody rb;
     // Start is called before the first frame update
     void Start()
     {
         acceleration = baseAcceleration;
+        rb = GetComponent<Rigidbody>();
     }
 
     // Update is called once per frame
@@ -55,10 +56,13 @@ public class MoveBall : MonoBehaviour
         }
 
         //Jump physics
-        //Taken from https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/transform/translate
-        if ((Input.GetKey(KeyCode.Space))&&(isJumping == false)){
+        //Help from https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/transform/translate
+        // and https://stackoverflow.com/questions/58377170/how-to-jump-in-unity-3d
+        if ((Input.GetKey(KeyCode.Space)) && (isJumping == false))
+        {
             Debug.Log("Space was pressed");
-            transform.Translate(Vector3.up * JumpHeight);
+            rb.AddForce(Vector3.up * JumpHeight, ForceMode.Impulse);
+            isJumping = true;
         }
 
         //Increase stroke count on jump
@@ -66,6 +70,7 @@ public class MoveBall : MonoBehaviour
 
         RollForward();
         SetSpeed();
+        
         
     }
 
@@ -92,5 +97,11 @@ public class MoveBall : MonoBehaviour
             if (speed == 2){ speed = 3; }
             if (speed == 1) { speed = 2; }
         }
+    }
+
+
+    void OnCollisionEnter(Collision collision)
+    {
+        isJumping = false;
     }
 }
