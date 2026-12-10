@@ -24,12 +24,21 @@ public class MoveBall : MonoBehaviour
     //Score in golf
     public float stroke;
     public float finalStrokeCount;
-    Rigidbody rb;
+    Rigidbody rb;    
+    
+    //AudioSource Variable
+    private AudioSource audioSource;
+
+    public AudioClip golfballHit;
+    public AudioClip hurt;
+
     // Start is called before the first frame update
     void Start()
     {
         acceleration = baseAcceleration;
         rb = GetComponent<Rigidbody>();
+
+        audioSource = GetComponent<AudioSource>();
     }
 
     // Update is called once per frame
@@ -73,7 +82,7 @@ public class MoveBall : MonoBehaviour
         }
 
         //Increase stroke count on jump
-        if (Input.GetKeyUp(KeyCode.Space)) {stroke++; }
+        if (Input.GetKeyUp(KeyCode.Space)) {stroke++;  }
 
 
         //Will reset the rotation
@@ -95,10 +104,11 @@ public class MoveBall : MonoBehaviour
         if (Input.GetKey(KeyCode.R))
         {
             Debug.Log("R was pressed");
+            rb.freezeRotation = false;
             transform.position = defaultPos;
             transform.rotation = defaultRot;
-            stroke = 0;
-            rb.freezeRotation = false;
+            stroke = 0;   
+            gameWon = false;
         }
         if (Input.GetKeyUp(KeyCode.R))
         {
@@ -130,6 +140,12 @@ public class MoveBall : MonoBehaviour
         if (collision.gameObject.CompareTag("FinalSpot"))
         {
             gameWon = true;
+            audioSource.PlayOneShot(golfballHit);
+        }
+        if (collision.gameObject.CompareTag("Enemy"))
+        {
+            
+            audioSource.PlayOneShot(hurt);
         }
     }
 
