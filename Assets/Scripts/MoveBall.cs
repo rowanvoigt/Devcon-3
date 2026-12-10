@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SocialPlatforms.Impl;
 
 public class MoveBall : MonoBehaviour
 {
@@ -12,11 +13,17 @@ public class MoveBall : MonoBehaviour
     bool isPressed = false;
     bool isJumping = false;
 
+    bool gameWon = false;
+
+    //Default values for reset
+    Vector3 defaultPos = new Vector3(6.98999977f, 2.35599995f, 0.200000003f);
+    Quaternion defaultRot = new Quaternion(0, -0.705402792f, 0, 0.708806694f);
+
     public float JumpHeight;
 
     //Score in golf
     public float stroke;
-
+    public float finalStrokeCount;
     Rigidbody rb;
     // Start is called before the first frame update
     void Start()
@@ -68,9 +75,39 @@ public class MoveBall : MonoBehaviour
         //Increase stroke count on jump
         if (Input.GetKeyUp(KeyCode.Space)) {stroke++; }
 
-        RollForward();
-        SetSpeed();
-        
+
+        //Will reset the rotation
+        if (Input.GetKey(KeyCode.E))
+        {
+            transform.rotation = defaultRot;
+            rb.freezeRotation = true;
+            
+        }
+        if (Input.GetKeyUp(KeyCode.E))
+        {
+            rb.freezeRotation = false;
+            stroke += 1;      
+        }
+
+
+
+        //Will reset the game
+        if (Input.GetKey(KeyCode.R))
+        {
+            Debug.Log("R was pressed");
+            transform.position = defaultPos;
+            transform.rotation = defaultRot;
+            stroke = 0;
+            rb.freezeRotation = false;
+        }
+        if (Input.GetKeyUp(KeyCode.R))
+        {
+            rb.freezeRotation = false;
+        }
+
+        //Will count all to final score
+        if (gameWon == false){ finalStrokeCount = stroke; }
+        RollForward();        
         
     }
 
@@ -86,22 +123,17 @@ public class MoveBall : MonoBehaviour
         else if (acceleration <= 0){ isPressed = false; acceleration = baseAcceleration; }
     }
 
-    /// <summary>
-    /// Allows the player to set their speed
-    /// </summary>
-    void SetSpeed(){
-        if (Input.GetKey(KeyCode.E))
-        {
-            Debug.Log("E was pressed");
-            if (speed == 3){ speed = 1; }
-            if (speed == 2){ speed = 3; }
-            if (speed == 1) { speed = 2; }
-        }
-    }
-
 
     void OnCollisionEnter(Collision collision)
     {
         isJumping = false;
+        if (collision.gameObject.CompareTag("FinalSpot"))
+        {
+            gameWon = true;
+        }
+    }
+
+    public bool IsGameWon(){
+        return gameWon;
     }
 }
