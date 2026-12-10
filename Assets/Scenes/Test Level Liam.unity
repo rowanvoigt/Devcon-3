@@ -554,6 +554,7 @@ GameObject:
   - component: {fileID: 346631733}
   - component: {fileID: 346631732}
   - component: {fileID: 346631737}
+  - component: {fileID: 346631738}
   m_Layer: 0
   m_Name: GolfBall
   m_TagString: Untagged
@@ -691,6 +692,102 @@ MonoBehaviour:
   JumpHeight: 7
   stroke: 0
   finalStrokeCount: 0
+--- !u!82 &346631738
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 346631731}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 4536e89d8e0b27443b6413a4518d857e, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &357839236
 GameObject:
   m_ObjectHideFlags: 0
@@ -1268,8 +1365,8 @@ Transform:
   m_GameObject: {fileID: 470448939}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.973179, z: 0, w: -0.23004957}
-  m_LocalPosition: {x: -2.69, y: -16.82, z: -4.56}
-  m_LocalScale: {x: 1.08, y: 0.26, z: 0.22}
+  m_LocalPosition: {x: -2.69, y: -15.81, z: -4.56}
+  m_LocalScale: {x: 1.08, y: 2.4210649, z: 0.22}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2061648393}
@@ -1720,8 +1817,8 @@ Transform:
   m_GameObject: {fileID: 594083121}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7089555, z: 0, w: 0.7052532}
-  m_LocalPosition: {x: -8.28, y: 13.79, z: 22.91}
-  m_LocalScale: {x: 1.67, y: 0.94, z: 2.84}
+  m_LocalPosition: {x: -8.69, y: 13.79, z: 22.91}
+  m_LocalScale: {x: 1.67, y: 0.94, z: 2.2160802}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1830076744}
@@ -2785,8 +2882,8 @@ Transform:
   m_GameObject: {fileID: 824846923}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.68, y: -0.33, z: -0.68}
-  m_LocalScale: {x: 3.18, y: 0.34, z: 2.78}
+  m_LocalPosition: {x: -1.68, y: -0.37, z: -0.68}
+  m_LocalScale: {x: 3.18, y: 0.920992, z: 2.78}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2061648393}
@@ -3946,8 +4043,8 @@ Transform:
   m_GameObject: {fileID: 1231706614}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7089555, z: 0, w: 0.7052532}
-  m_LocalPosition: {x: -8.3, y: 12.04, z: 18.5}
-  m_LocalScale: {x: 1.67, y: 0.94, z: 2.84}
+  m_LocalPosition: {x: -8.68, y: 12.04, z: 18.5}
+  m_LocalScale: {x: 1.67, y: 0.94, z: 1.8857316}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1830076744}
@@ -5735,8 +5832,8 @@ Transform:
   m_GameObject: {fileID: 1827659999}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0.9863288, z: 0, w: 0.16478944}
-  m_LocalPosition: {x: -0.8, y: -16.82, z: -3.08}
-  m_LocalScale: {x: 1.16, y: 0.26, z: 0.22}
+  m_LocalPosition: {x: -0.8, y: -15.86, z: -3.08}
+  m_LocalScale: {x: 1.16, y: 2.363374, z: 0.22}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2061648393}
