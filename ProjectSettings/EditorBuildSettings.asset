@@ -6,6 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Test Level Liam.unity
+    path: Assets/Scenes/Level 1.unity
     guid: 431208fac97789549b74b84bb6f0b8d8
   m_configObjects: {}
