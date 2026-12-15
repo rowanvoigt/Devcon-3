@@ -7,7 +7,18 @@ Contributors
    
 ## We are making a 3D Golf game, with a focus on verticality
 
-# Sources  
+## Design Rationale
+The game is based on golfing and rolling a ball around. There is a hill at the end of the level that the player can roll on to position themselves for the final obstacles.
+
+## Playtest feedback
+After setting up the playtest project, this was the major feedback:  
+*"Understanding that it is a Golf Game, it does not feel like a Golf Game and definitely needs some work. Not feeling like a Golf Game is definitely fine, but it definitely should have used it as a Base."*  
+-> Added some golf aesthetics, including more visuals and audio. Made the golf ball roll properly. 
+
+*"It was incredibly difficult telling where to go in the level. Perhaps a Marker or UI Minimap would help"*  
+-> Added an extra camera angle that will show the entire map
+
+## Sources  
 - Golf ball texture from https://www.pngfind.com/mpng/Jhomm_golf-ball-png-download-image-transparent-png/ and edited it to wrap around a sphere as texture 
 - Wind Sound Effect from: https://pixabay.com/users/dragon-studio-38165424
 - Golf Ball Sound effect from: https://www.youtube.com/watch?v=iw5YWzGUMPc
