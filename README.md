@@ -18,6 +18,9 @@ After setting up the playtest project, this was the major feedback:
 *"It was incredibly difficult telling where to go in the level. Perhaps a Marker or UI Minimap would help"*  
 -> Added an extra camera angle that will show the entire map
 
+*"In regards to the Objective Statement, I don't think the current prototype answers the question as there isn't much challenge to the track / obstacle course, and the fact that you could technically bypass the whole level as well"*
+-> Capped the jump height and made it so the player must be touching an object to jump. Added more obstacles for the player to dodge.
+
 ## Sources  
 - Golf ball texture from https://www.pngfind.com/mpng/Jhomm_golf-ball-png-download-image-transparent-png/ and edited it to wrap around a sphere as texture 
 - Wind Sound Effect from: https://pixabay.com/users/dragon-studio-38165424
