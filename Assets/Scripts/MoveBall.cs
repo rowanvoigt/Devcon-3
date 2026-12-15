@@ -21,6 +21,9 @@ public class MoveBall : MonoBehaviour
 
     public float JumpHeight;
 
+    //Used to move ball around
+    float moveDistance = 0.01f;
+
     //Score in golf
     public float stroke;
     public float finalStrokeCount;
@@ -44,32 +47,43 @@ public class MoveBall : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
-        
+
+
         //Should send the ball forward
         if (Input.GetKey(KeyCode.W))
         {
             Debug.Log("W was pressed");
-            transform.Translate(Vector3.forward * speed * Time.deltaTime);
+            //transform.Translate(Vector3.forward * speed * Time.deltaTime);
+            transform.position = new Vector3(transform.position.x - moveDistance, transform.position.y, transform.position.z);
 
         }
-
         //Used to slighly roll ball forward after press. Increase stroke count
         if (Input.GetKeyUp(KeyCode.W)){ isPressed = true; stroke++; }
 
         //Will turn the ball left
         if (Input.GetKey(KeyCode.A)){
             Debug.Log("A was pressed");
-            transform.Rotate(0f, -1f, 0f);
+            transform.position = new Vector3(transform.position.x, transform.position.y , transform.position.z - moveDistance);
         }
+        if (Input.GetKeyUp(KeyCode.A)) { stroke++; }
 
         //Will turn the ball right
         if (Input.GetKey(KeyCode.D))
         {
             Debug.Log("D was pressed");
-            transform.Rotate(0f, 1f, 0f);
-
+            transform.position = new Vector3(transform.position.x, transform.position.y, transform.position.z + moveDistance);
         }
+        if (Input.GetKeyUp(KeyCode.D)) { stroke++; }
+
+
+        //Should send the ball forward
+        if (Input.GetKey(KeyCode.S))
+        {
+            Debug.Log("S was pressed");
+            transform.position = new Vector3(transform.position.x + moveDistance, transform.position.y, transform.position.z);
+        }
+        //Used to slighly roll ball forward after press. Increase stroke count
+        if (Input.GetKeyUp(KeyCode.S)) { isPressed = true; stroke++; }
 
         //Jump physics
         //Help from https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/transform/translate
