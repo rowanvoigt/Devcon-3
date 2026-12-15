@@ -5,10 +5,9 @@ Contributors
 - Hannah Hall 
 - Grace Hundertmark
    
-## We are making a 3D Golf game, with a focus on verticality
-
 ## Design Rationale
-The game is based on golfing and rolling a ball around. There is a hill at the end of the level that the player can roll on to position themselves for the final obstacles.
+"How could a golf game be designed with verticality in mind?"  
+The game is based on golfing and rolling a ball around. Golf is based on getting the lowest score as possible, and the more movements the player makes the higher their score will be. There is a hill at the end of the level that the player can roll on to position themselves for the final obstacles.
 
 ## Playtest feedback
 After setting up the playtest project, this was the major feedback:  
@@ -18,7 +17,7 @@ After setting up the playtest project, this was the major feedback:
 *"It was incredibly difficult telling where to go in the level. Perhaps a Marker or UI Minimap would help"*  
 -> Added an extra camera angle that will show the entire map
 
-*"In regards to the Objective Statement, I don't think the current prototype answers the question as there isn't much challenge to the track / obstacle course, and the fact that you could technically bypass the whole level as well"*
+*"In regards to the Objective Statement, I don't think the current prototype answers the question as there isn't much challenge to the track / obstacle course, and the fact that you could technically bypass the whole level as well"*  
 -> Capped the jump height and made it so the player must be touching an object to jump. Added more obstacles for the player to dodge.
 
 ## Sources  
