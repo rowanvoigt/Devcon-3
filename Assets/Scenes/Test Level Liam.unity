@@ -688,7 +688,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   baseAcceleration: 3
-  JumpHeight: 7
+  JumpHeight: 9
   stroke: 0
   finalStrokeCount: 0
   golfballHit: {fileID: 8300000, guid: b4b87509520b7ce4d8732888aad97a65, type: 3}
@@ -7132,7 +7132,7 @@ Camera:
   field of view: 40
   orthographic: 0
   orthographic size: 5
-  m_Depth: -1
+  m_Depth: 3
   m_CullingMask:
     serializedVersion: 2
     m_Bits: 4294967295

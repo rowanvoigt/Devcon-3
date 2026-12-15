@@ -22,7 +22,7 @@ public class MoveBall : MonoBehaviour
     public float JumpHeight;
 
     //Used to move ball around
-    float moveDistance = 0.01f;
+    float moveDistance = 0.04f;
 
     //Score in golf
     public float stroke;
@@ -55,10 +55,10 @@ public class MoveBall : MonoBehaviour
             Debug.Log("W was pressed");
             //transform.Translate(Vector3.forward * speed * Time.deltaTime);
             transform.position = new Vector3(transform.position.x - moveDistance, transform.position.y, transform.position.z);
-
         }
         //Used to slighly roll ball forward after press. Increase stroke count
-        if (Input.GetKeyUp(KeyCode.W)){ isPressed = true; stroke++; }
+        if (Input.GetKeyUp(KeyCode.W)){  stroke++; }
+
 
         //Will turn the ball left
         if (Input.GetKey(KeyCode.A)){
@@ -66,6 +66,7 @@ public class MoveBall : MonoBehaviour
             transform.position = new Vector3(transform.position.x, transform.position.y , transform.position.z - moveDistance);
         }
         if (Input.GetKeyUp(KeyCode.A)) { stroke++; }
+
 
         //Will turn the ball right
         if (Input.GetKey(KeyCode.D))
@@ -82,7 +83,6 @@ public class MoveBall : MonoBehaviour
             Debug.Log("S was pressed");
             transform.position = new Vector3(transform.position.x + moveDistance, transform.position.y, transform.position.z);
         }
-        //Used to slighly roll ball forward after press. Increase stroke count
         if (Input.GetKeyUp(KeyCode.S)) { isPressed = true; stroke++; }
 
         //Jump physics
@@ -112,7 +112,11 @@ public class MoveBall : MonoBehaviour
             stroke += 1;      
         }
 
-
+        //Will close the game
+        if ((Input.GetKey(KeyCode.Escape))||(Input.GetKey(KeyCode.P)))
+        {
+            Application.Quit();
+        }
 
         //Will reset the game
         if (Input.GetKey(KeyCode.R))
