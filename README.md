@@ -21,7 +21,9 @@ After setting up the playtest project, this was the major feedback:
 -> Capped the jump height and made it so the player must be touching an object to jump. Added more obstacles for the player to dodge.
 
 ## Sources  
-- Golf ball texture from https://www.pngfind.com/mpng/Jhomm_golf-ball-png-download-image-transparent-png/ and edited it to wrap around a sphere as texture 
+- Golf ball texture from https://assetstore.unity.com/packages/3d/props/free-sport-balls-293937 | Placeholder: https://www.pngfind.com/mpng/Jhomm_golf-ball-png-download-image-transparent-png/ and edited it to wrap around a sphere as texture
+- Obstacle Material: https://assetstore.unity.com/packages/2d/textures-materials/wood/yughues-free-wooden-floor-materials-13213
+- Grass / Course Floor: https://antxxnassets.itch.io/lowpoly-minigolf-kit-free
 - Wind Sound Effect from: https://pixabay.com/users/dragon-studio-38165424
 - Golf Ball Sound effect from: https://www.youtube.com/watch?v=iw5YWzGUMPc
 - Hitting enemy sound from: https://www.youtube.com/watch?v=OZdIbJZdSZw
