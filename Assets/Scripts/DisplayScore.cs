@@ -28,7 +28,7 @@ public class DisplayScore : MonoBehaviour
 
         if (showControls == true)
         {
-            PlayerScore.text = "Controls \n A - Move left \n W - Move forwards  \n D - Move Right \n S - Move Back \n Space - Jump \n C - View whole course \n ESC - Exit \n PRESS C TO BEGIN";
+            PlayerScore.text = "Controls \n A - Move left \n W - Move forwards  \n D - Move Right \n S - Move Back \n Space - Jump \n R - Reset Game \n C - View whole course \n ESC - Exit \n PRESS C TO BEGIN";
         }
         if (Input.GetKeyUp(KeyCode.C)) { showControls = false; }
 
