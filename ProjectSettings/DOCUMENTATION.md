@@ -22,7 +22,11 @@ The player will have to think about where they choose to move the ball to, and h
 
 # Iterations and Feedback:
 ## Iteration 1
+<img width="2530" height="1256" alt="image" src="https://github.com/user-attachments/assets/456a1110-caba-447a-b141-6c0ae10837c2" />
+
 The ball was simply a player controller, and did not have any rolling mechanics. The prototype was simply a way of testing if the layout of the map worked with our mechanic concepts, and if the mechanics worked well with our idea of verticality.
+<img width="1428" height="961" alt="image" src="https://github.com/user-attachments/assets/f89cd972-8940-45bb-8f52-cadc46a59a62" />
+
 ### Feedback and Changes for Iteration 1
 "Understanding that it is a Golf Game, it does not feel like a Golf Game and definitely needs some work. Not feeling like a Golf Game is definitely fine, but it definitely should have used it as a Base."
 -> Added some golf aesthetics, including more visuals and audio. Made the golf ball roll properly.
@@ -35,6 +39,8 @@ The ball was simply a player controller, and did not have any rolling mechanics.
 
 ## Iteration 2
 The ball had rotation and physics, more obstacles were blcking the players path, movement was smoothed out, the course and ball were textured to properly portray the game as a golfing sim, and the final goal was moved to a different location to allow for the physics of the ball to be used properly.
+<img width="1919" height="870" alt="image" src="https://github.com/user-attachments/assets/36369153-0676-4196-9008-9b87e19e7db0" />
+
 
 # Sourcing:
 
